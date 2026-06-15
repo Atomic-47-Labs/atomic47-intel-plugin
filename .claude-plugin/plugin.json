@@ -1,0 +1,9 @@
+{
+  "name": "atomic47-intel",
+  "version": "1.0.0",
+  "description": "Atomic47 Intel — a suite of 19 intelligence-gathering and deal-workflow skills covering entity research, harvesting (web, PDF, RSS, Gmail, Slack, Sheets, GDocs, files), signal logging, mandate matching, longlist building, regulatory monitoring, network mapping, and briefing.",
+  "author": {
+    "name": "Atomic 47 Labs",
+    "url": "https://github.com/Atomic-47-Labs"
+  }
+}
